@@ -137,8 +137,8 @@ public class BigramModel {
      * @pre: fileName is a legal file path
      */
     public void saveModel(String fileName) throws IOException { // Question 3
-        String newLine = System.lineSeparator();
-
+        String newLine = "\n";
+        
         // The vocabulary file
         BufferedWriter vocWriter = new BufferedWriter(new FileWriter(fileName + VOC_FILE_SUFFIX));
         vocWriter.write(mVocabulary.length + " words" + newLine);
